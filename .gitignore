@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/videos/
+data/osm_cache/
+models/*.pt
+/yolov8n.pt
