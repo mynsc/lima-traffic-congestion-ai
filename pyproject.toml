@@ -1,0 +1,23 @@
+[project]
+name = "smart-traffic-lima"
+version = "1.0.0"
+description = "Sistema Inteligente de Control Semafórico Basado en Visión Computacional"
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 88
+target-version = ["py310", "py311", "py312"]
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+    data
+  | models
+  | venv
+  | \.venv
+)/
+'''
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

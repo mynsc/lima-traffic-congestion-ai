@@ -1,7 +1,22 @@
-ultralytics
-opencv-python
-streamlit
-pandas
-pytest
-black
-flake8
+# Smart Traffic Lima - dependencias con versiones fijadas (Python 3.10 - 3.13)
+# Instalación: pip install -r requirements.txt
+
+# Visión computacional y detección
+ultralytics==8.4.228
+lap==0.5.12
+opencv-python==4.14.0.94
+numpy==2.3.5
+
+# Launcher (customtkinter sobre tkinter) y vista previa
+customtkinter==5.2.2
+Pillow==11.3.0
+
+# Dashboard y análisis
+streamlit==1.50.0
+pandas==2.3.3
+altair==5.5.0
+
+# Calidad de código y pruebas
+pytest==8.4.2
+black==25.9.0
+flake8==7.3.0
